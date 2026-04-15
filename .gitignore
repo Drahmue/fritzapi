@@ -1,0 +1,9 @@
+*.ini
+!*.ini.template
+logs/
+*.log
+__pycache__/
+.venv/
+*.csv
+.vscode/
+data/

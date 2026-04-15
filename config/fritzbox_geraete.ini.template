@@ -1,0 +1,18 @@
+# fritzbox_geraete - Konfigurationsvorlage
+# ================================================
+# ANLEITUNG:
+# 1. Kopiere diese Datei nach: config/fritzbox_geraete.ini
+# 2. Passe die Werte an deine Umgebung an
+# 3. fritzbox_geraete.ini ist in .gitignore (nicht committen!)
+# ================================================
+
+[fritzbox]
+ip = 192.168.178.1              # IP-Adresse der Fritzbox
+password = DEIN_PASSWORT        # Fritzbox-Passwort (Anmeldung Benutzeroberfläche)
+
+[output]
+log_file = logs/fritzbox_geraete.log   # Pfad zur Log-Datei
+csv_file = data/fritzbox_geraete.csv   # Basis-Pfad für CSV-Export (Zeitstempel wird angehängt)
+
+[filter]
+dhcp_pool_limit = 200           # Hosts mit IP-Endung > diesem Wert gelten als "außerhalb DHCP-Pool"
